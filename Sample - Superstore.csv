@@ -1,0 +1,201 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer Name,Segment,City,State,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+CA-10001,10/09/2023,10/11/2023,Same Day,Customer 3,Consumer,Los Angeles,California,East,Technology,Phones,350.35,2,0.0,52.55
+CA-10002,09/08/2024,09/09/2024,Second Class,Customer 29,Home Office,Chicago,Illinois,Central,Furniture,Chairs,850.64,9,0.3,0.0
+CA-10003,03/08/2024,03/11/2024,Standard Class,Customer 6,Corporate,Seattle,Washington,East,Furniture,Chairs,431.25,4,0.2,21.56
+CA-10004,09/28/2023,09/29/2023,Same Day,Customer 6,Home Office,Chicago,Illinois,Central,Office Supplies,Paper,1100.0,9,0.0,165.0
+CA-10005,08/14/2024,08/16/2024,First Class,Customer 6,Consumer,New York City,New York,East,Technology,Copiers,1062.77,1,0.1,106.28
+CA-10006,10/12/2024,10/15/2024,First Class,Customer 45,Home Office,Miami,Florida,East,Office Supplies,Paper,260.73,6,0.1,26.07
+CA-10007,06/30/2024,07/06/2024,First Class,Customer 60,Home Office,Houston,Texas,West,Technology,Copiers,382.32,8,0.3,0.0
+CA-10008,08/23/2023,08/24/2023,Standard Class,Customer 14,Home Office,Los Angeles,California,Central,Technology,Accessories,1211.47,7,0.2,60.57
+CA-10009,02/10/2024,02/16/2024,Second Class,Customer 48,Home Office,Miami,Florida,Central,Furniture,Bookcases,699.1,5,0.1,69.91
+CA-10010,08/20/2024,08/24/2024,Standard Class,Customer 49,Consumer,Miami,Florida,East,Technology,Copiers,555.75,3,0.3,0.0
+CA-10011,11/27/2024,12/01/2024,Same Day,Customer 34,Corporate,Houston,Texas,East,Furniture,Bookcases,902.69,7,0.3,0.0
+CA-10012,11/29/2024,12/04/2024,First Class,Customer 28,Consumer,Los Angeles,California,South,Technology,Copiers,1131.3,6,0.0,169.69
+CA-10013,09/27/2023,10/02/2023,First Class,Customer 54,Home Office,Seattle,Washington,West,Furniture,Bookcases,1147.7,9,0.0,172.16
+CA-10014,07/06/2024,07/11/2024,Same Day,Customer 2,Consumer,Houston,Texas,Central,Furniture,Tables,1379.37,10,0.2,68.97
+CA-10015,09/04/2023,09/09/2023,Standard Class,Customer 49,Home Office,Los Angeles,California,West,Office Supplies,Binders,1421.49,2,0.3,0.0
+CA-10016,07/16/2024,07/18/2024,Second Class,Customer 60,Home Office,Miami,Florida,West,Furniture,Bookcases,412.28,10,0.3,0.0
+CA-10017,11/18/2024,11/24/2024,Standard Class,Customer 16,Consumer,Miami,Florida,East,Technology,Accessories,572.66,9,0.3,0.0
+CA-10018,07/21/2024,07/23/2024,Standard Class,Customer 15,Consumer,Chicago,Illinois,East,Office Supplies,Binders,890.89,1,0.0,133.63
+CA-10019,09/01/2023,09/04/2023,Same Day,Customer 16,Corporate,Chicago,Illinois,South,Office Supplies,Binders,1010.09,4,0.1,101.01
+CA-10020,11/05/2024,11/09/2024,Standard Class,Customer 44,Home Office,Los Angeles,California,East,Furniture,Chairs,544.36,7,0.3,0.0
+CA-10021,12/14/2023,12/15/2023,Second Class,Customer 28,Consumer,Seattle,Washington,Central,Furniture,Tables,388.01,4,0.3,0.0
+CA-10022,03/29/2024,04/03/2024,Standard Class,Customer 60,Consumer,Los Angeles,California,West,Office Supplies,Binders,164.9,9,0.0,24.73
+CA-10023,08/07/2023,08/11/2023,Standard Class,Customer 25,Corporate,Miami,Florida,South,Office Supplies,Paper,1355.62,3,0.3,0.0
+CA-10024,07/23/2024,07/29/2024,First Class,Customer 14,Consumer,Seattle,Washington,East,Office Supplies,Paper,1083.24,3,0.1,108.32
+CA-10025,02/21/2023,02/26/2023,Standard Class,Customer 33,Consumer,Los Angeles,California,West,Technology,Accessories,725.65,9,0.1,72.56
+CA-10026,11/22/2024,11/24/2024,Standard Class,Customer 40,Consumer,Los Angeles,California,South,Furniture,Bookcases,617.59,10,0.1,61.76
+CA-10027,06/19/2024,06/22/2024,Second Class,Customer 17,Corporate,Chicago,Illinois,West,Technology,Copiers,1403.37,4,0.2,70.17
+CA-10028,04/13/2024,04/16/2024,Same Day,Customer 40,Home Office,New York City,New York,East,Technology,Copiers,1394.95,2,0.0,209.24
+CA-10029,06/02/2024,06/05/2024,Second Class,Customer 24,Corporate,Houston,Texas,West,Furniture,Bookcases,216.04,6,0.0,32.41
+CA-10030,11/06/2023,11/11/2023,First Class,Customer 60,Home Office,Seattle,Washington,East,Office Supplies,Storage,1476.1,9,0.0,221.41
+CA-10031,04/20/2023,04/26/2023,Second Class,Customer 46,Corporate,Los Angeles,California,West,Furniture,Tables,838.77,5,0.2,41.94
+CA-10032,06/01/2024,06/05/2024,Same Day,Customer 54,Corporate,New York City,New York,East,Technology,Copiers,391.66,1,0.0,58.75
+CA-10033,10/14/2024,10/17/2024,Standard Class,Customer 8,Consumer,Houston,Texas,West,Furniture,Tables,259.14,8,0.3,0.0
+CA-10034,08/19/2024,08/24/2024,First Class,Customer 24,Consumer,New York City,New York,Central,Technology,Phones,239.18,3,0.0,35.88
+CA-10035,11/13/2024,11/14/2024,Second Class,Customer 60,Consumer,Houston,Texas,West,Furniture,Bookcases,543.44,9,0.3,0.0
+CA-10036,07/03/2023,07/09/2023,First Class,Customer 11,Home Office,Los Angeles,California,East,Furniture,Tables,1388.24,7,0.1,138.82
+CA-10037,08/16/2023,08/18/2023,First Class,Customer 53,Consumer,Miami,Florida,West,Office Supplies,Binders,1228.55,8,0.2,61.43
+CA-10038,02/13/2024,02/16/2024,First Class,Customer 42,Home Office,Houston,Texas,South,Furniture,Bookcases,432.33,2,0.2,21.62
+CA-10039,01/29/2023,01/30/2023,First Class,Customer 3,Consumer,New York City,New York,South,Technology,Copiers,1318.02,5,0.1,131.8
+CA-10040,03/22/2024,03/27/2024,Second Class,Customer 17,Consumer,New York City,New York,South,Office Supplies,Storage,1476.67,2,0.3,0.0
+CA-10041,12/04/2024,12/10/2024,Same Day,Customer 5,Home Office,Chicago,Illinois,Central,Furniture,Bookcases,1411.59,4,0.2,70.58
+CA-10042,05/08/2023,05/14/2023,Same Day,Customer 21,Corporate,Seattle,Washington,Central,Technology,Accessories,1352.07,9,0.2,67.6
+CA-10043,03/06/2024,03/12/2024,Same Day,Customer 36,Consumer,Houston,Texas,Central,Technology,Phones,1411.74,3,0.2,70.59
+CA-10044,08/16/2024,08/21/2024,Same Day,Customer 44,Consumer,Miami,Florida,South,Office Supplies,Binders,988.96,8,0.3,0.0
+CA-10045,03/28/2023,03/31/2023,Standard Class,Customer 53,Consumer,Seattle,Washington,Central,Technology,Phones,782.87,10,0.2,39.14
+CA-10046,01/26/2023,01/27/2023,Same Day,Customer 27,Home Office,Houston,Texas,West,Furniture,Chairs,382.37,8,0.0,57.36
+CA-10047,05/21/2024,05/25/2024,Same Day,Customer 15,Consumer,Miami,Florida,South,Technology,Copiers,381.1,1,0.0,57.16
+CA-10048,05/05/2023,05/09/2023,Same Day,Customer 40,Home Office,Houston,Texas,South,Furniture,Bookcases,217.34,8,0.2,10.87
+CA-10049,05/01/2024,05/05/2024,Same Day,Customer 41,Consumer,Houston,Texas,Central,Technology,Accessories,403.6,4,0.2,20.18
+CA-10050,10/20/2023,10/22/2023,Second Class,Customer 10,Consumer,Seattle,Washington,South,Office Supplies,Binders,422.14,6,0.0,63.32
+CA-10051,08/08/2023,08/09/2023,Same Day,Customer 4,Consumer,Seattle,Washington,South,Technology,Phones,634.0,6,0.3,0.0
+CA-10052,01/21/2023,01/26/2023,First Class,Customer 49,Corporate,Seattle,Washington,South,Office Supplies,Storage,582.96,1,0.2,29.15
+CA-10053,07/13/2024,07/18/2024,First Class,Customer 28,Corporate,Seattle,Washington,East,Technology,Copiers,1348.76,8,0.1,134.88
+CA-10054,11/26/2024,11/30/2024,Standard Class,Customer 59,Corporate,Seattle,Washington,East,Office Supplies,Paper,1091.79,8,0.1,109.18
+CA-10055,05/19/2023,05/23/2023,First Class,Customer 14,Corporate,Miami,Florida,Central,Furniture,Bookcases,288.96,5,0.3,0.0
+CA-10056,03/07/2024,03/10/2024,Standard Class,Customer 23,Consumer,New York City,New York,East,Office Supplies,Paper,1255.67,8,0.0,188.35
+CA-10057,09/11/2023,09/13/2023,Second Class,Customer 9,Corporate,Los Angeles,California,East,Technology,Phones,1262.06,10,0.1,126.21
+CA-10058,12/17/2024,12/20/2024,Second Class,Customer 20,Consumer,Miami,Florida,East,Technology,Phones,1155.01,3,0.0,173.25
+CA-10059,01/20/2024,01/24/2024,Second Class,Customer 7,Home Office,Seattle,Washington,Central,Office Supplies,Storage,1413.38,4,0.0,212.01
+CA-10060,08/02/2024,08/03/2024,Standard Class,Customer 33,Home Office,Los Angeles,California,Central,Technology,Copiers,533.86,7,0.2,26.69
+CA-10061,04/19/2023,04/23/2023,Same Day,Customer 12,Home Office,Miami,Florida,Central,Furniture,Tables,1441.97,8,0.1,144.2
+CA-10062,04/21/2024,04/25/2024,First Class,Customer 55,Consumer,Miami,Florida,East,Technology,Copiers,1242.09,10,0.2,62.1
+CA-10063,04/20/2024,04/25/2024,Standard Class,Customer 32,Corporate,Houston,Texas,West,Office Supplies,Paper,923.29,7,0.2,46.16
+CA-10064,09/22/2023,09/25/2023,Standard Class,Customer 34,Consumer,New York City,New York,East,Office Supplies,Binders,433.89,10,0.2,21.69
+CA-10065,05/15/2024,05/20/2024,Same Day,Customer 51,Consumer,Miami,Florida,East,Furniture,Bookcases,1142.08,8,0.3,0.0
+CA-10066,12/09/2024,12/11/2024,Same Day,Customer 36,Home Office,Miami,Florida,Central,Office Supplies,Binders,473.18,10,0.2,23.66
+CA-10067,12/05/2023,12/08/2023,First Class,Customer 15,Consumer,Chicago,Illinois,West,Office Supplies,Storage,1060.23,5,0.2,53.01
+CA-10068,07/02/2024,07/08/2024,First Class,Customer 47,Home Office,Seattle,Washington,Central,Office Supplies,Binders,294.02,4,0.3,0.0
+CA-10069,08/21/2023,08/24/2023,First Class,Customer 3,Consumer,New York City,New York,Central,Furniture,Chairs,285.57,1,0.1,28.56
+CA-10070,05/17/2024,05/18/2024,Same Day,Customer 31,Corporate,Seattle,Washington,Central,Technology,Phones,1311.63,10,0.2,65.58
+CA-10071,05/04/2024,05/05/2024,Standard Class,Customer 37,Home Office,New York City,New York,East,Furniture,Chairs,1236.73,7,0.3,0.0
+CA-10072,11/08/2023,11/09/2023,Second Class,Customer 50,Home Office,Chicago,Illinois,South,Furniture,Chairs,1491.0,2,0.3,0.0
+CA-10073,08/25/2024,08/29/2024,Standard Class,Customer 49,Consumer,New York City,New York,West,Office Supplies,Paper,471.96,10,0.0,70.79
+CA-10074,06/10/2023,06/12/2023,Standard Class,Customer 27,Corporate,Los Angeles,California,South,Office Supplies,Storage,277.24,2,0.1,27.72
+CA-10075,10/23/2023,10/29/2023,Second Class,Customer 60,Corporate,Houston,Texas,West,Office Supplies,Binders,438.42,8,0.0,65.76
+CA-10076,08/19/2023,08/25/2023,Standard Class,Customer 4,Consumer,Chicago,Illinois,Central,Office Supplies,Binders,240.5,5,0.1,24.05
+CA-10077,10/23/2023,10/27/2023,First Class,Customer 33,Home Office,Chicago,Illinois,South,Technology,Copiers,204.04,5,0.3,0.0
+CA-10078,02/10/2023,02/14/2023,Standard Class,Customer 6,Consumer,Chicago,Illinois,East,Office Supplies,Binders,1107.11,10,0.2,55.36
+CA-10079,02/11/2023,02/13/2023,Second Class,Customer 38,Corporate,Chicago,Illinois,South,Technology,Accessories,716.34,8,0.2,35.82
+CA-10080,02/23/2024,02/26/2024,First Class,Customer 27,Home Office,New York City,New York,South,Furniture,Tables,495.17,2,0.1,49.52
+CA-10081,07/17/2024,07/18/2024,First Class,Customer 8,Corporate,Miami,Florida,East,Office Supplies,Storage,693.14,6,0.2,34.66
+CA-10082,02/28/2024,02/29/2024,Same Day,Customer 49,Consumer,Miami,Florida,West,Technology,Copiers,297.62,6,0.3,0.0
+CA-10083,10/22/2023,10/26/2023,Standard Class,Customer 41,Home Office,Houston,Texas,West,Office Supplies,Storage,1323.65,8,0.0,198.55
+CA-10084,07/18/2024,07/19/2024,Standard Class,Customer 30,Consumer,New York City,New York,West,Technology,Phones,837.33,2,0.1,83.73
+CA-10085,06/05/2024,06/11/2024,Second Class,Customer 30,Home Office,New York City,New York,West,Office Supplies,Storage,424.67,8,0.3,0.0
+CA-10086,06/04/2024,06/10/2024,Same Day,Customer 22,Home Office,Chicago,Illinois,Central,Office Supplies,Binders,1321.4,2,0.2,66.07
+CA-10087,11/02/2023,11/07/2023,Same Day,Customer 35,Corporate,Seattle,Washington,Central,Furniture,Tables,878.29,8,0.1,87.83
+CA-10088,01/22/2024,01/26/2024,Same Day,Customer 15,Corporate,Chicago,Illinois,East,Office Supplies,Storage,1400.62,4,0.1,140.06
+CA-10089,12/23/2024,12/27/2024,Standard Class,Customer 9,Home Office,Miami,Florida,Central,Office Supplies,Storage,591.4,3,0.3,0.0
+CA-10090,06/22/2024,06/26/2024,Second Class,Customer 5,Corporate,Los Angeles,California,Central,Furniture,Tables,42.71,3,0.3,0.0
+CA-10091,02/12/2024,02/18/2024,First Class,Customer 41,Home Office,Seattle,Washington,South,Office Supplies,Storage,138.87,6,0.3,0.0
+CA-10092,03/12/2023,03/14/2023,Standard Class,Customer 28,Consumer,Chicago,Illinois,East,Technology,Phones,954.12,5,0.1,95.41
+CA-10093,11/03/2023,11/04/2023,First Class,Customer 24,Corporate,Seattle,Washington,West,Office Supplies,Binders,88.07,1,0.2,4.4
+CA-10094,08/02/2024,08/08/2024,Standard Class,Customer 40,Corporate,Miami,Florida,West,Furniture,Bookcases,1192.93,3,0.1,119.29
+CA-10095,08/26/2023,08/30/2023,Standard Class,Customer 58,Corporate,Houston,Texas,Central,Office Supplies,Storage,964.1,8,0.2,48.2
+CA-10096,03/17/2023,03/21/2023,Same Day,Customer 45,Corporate,Houston,Texas,South,Technology,Copiers,1418.95,10,0.2,70.95
+CA-10097,05/09/2024,05/10/2024,First Class,Customer 45,Corporate,Miami,Florida,East,Office Supplies,Binders,371.06,10,0.2,18.55
+CA-10098,01/09/2023,01/14/2023,First Class,Customer 50,Consumer,New York City,New York,Central,Technology,Accessories,1300.3,1,0.3,0.0
+CA-10099,09/27/2024,09/30/2024,Standard Class,Customer 20,Corporate,Houston,Texas,East,Furniture,Bookcases,1023.09,3,0.0,153.46
+CA-10100,05/15/2023,05/16/2023,Second Class,Customer 13,Consumer,Seattle,Washington,Central,Technology,Accessories,1366.25,6,0.3,0.0
+CA-10101,06/18/2023,06/21/2023,First Class,Customer 52,Consumer,New York City,New York,South,Technology,Copiers,1372.79,8,0.2,68.64
+CA-10102,11/23/2024,11/29/2024,Standard Class,Customer 51,Corporate,Houston,Texas,East,Furniture,Chairs,1018.12,7,0.2,50.91
+CA-10103,04/10/2024,04/13/2024,First Class,Customer 7,Home Office,Los Angeles,California,West,Office Supplies,Storage,1015.79,5,0.3,0.0
+CA-10104,07/28/2024,07/31/2024,Same Day,Customer 59,Home Office,Chicago,Illinois,Central,Office Supplies,Binders,1374.58,4,0.0,206.19
+CA-10105,05/24/2023,05/25/2023,Standard Class,Customer 7,Consumer,Los Angeles,California,West,Technology,Accessories,1420.47,5,0.3,0.0
+CA-10106,11/17/2024,11/23/2024,Second Class,Customer 57,Corporate,New York City,New York,East,Office Supplies,Paper,1050.8,9,0.3,0.0
+CA-10107,10/14/2023,10/15/2023,Same Day,Customer 16,Corporate,Miami,Florida,East,Office Supplies,Storage,1041.62,4,0.3,0.0
+CA-10108,10/22/2024,10/25/2024,Standard Class,Customer 55,Corporate,Chicago,Illinois,East,Technology,Accessories,109.61,5,0.1,10.96
+CA-10109,10/16/2024,10/21/2024,Second Class,Customer 9,Home Office,Seattle,Washington,West,Technology,Phones,1457.22,1,0.2,72.86
+CA-10110,08/23/2024,08/25/2024,Second Class,Customer 51,Home Office,Houston,Texas,East,Furniture,Bookcases,1223.32,4,0.2,61.17
+CA-10111,07/07/2024,07/10/2024,Second Class,Customer 1,Corporate,Houston,Texas,West,Office Supplies,Binders,1201.8,2,0.0,180.27
+CA-10112,06/28/2023,07/01/2023,Standard Class,Customer 31,Corporate,Los Angeles,California,Central,Technology,Accessories,97.55,7,0.0,14.63
+CA-10113,04/07/2024,04/12/2024,First Class,Customer 30,Home Office,Los Angeles,California,East,Technology,Copiers,347.89,10,0.0,52.18
+CA-10114,03/12/2024,03/18/2024,Standard Class,Customer 21,Home Office,Miami,Florida,West,Furniture,Tables,179.78,8,0.0,26.97
+CA-10115,10/01/2024,10/07/2024,First Class,Customer 30,Home Office,New York City,New York,South,Furniture,Chairs,886.34,6,0.3,0.0
+CA-10116,11/01/2024,11/07/2024,Same Day,Customer 29,Consumer,Los Angeles,California,South,Furniture,Bookcases,1319.01,9,0.1,131.9
+CA-10117,03/01/2024,03/07/2024,First Class,Customer 24,Consumer,Miami,Florida,South,Office Supplies,Paper,160.73,7,0.2,8.04
+CA-10118,04/06/2023,04/10/2023,Standard Class,Customer 38,Home Office,Los Angeles,California,Central,Furniture,Chairs,162.92,6,0.1,16.29
+CA-10119,12/29/2023,01/04/2024,First Class,Customer 39,Corporate,Miami,Florida,Central,Technology,Phones,1412.87,7,0.0,211.93
+CA-10120,08/06/2023,08/08/2023,First Class,Customer 55,Home Office,Chicago,Illinois,Central,Furniture,Bookcases,991.97,4,0.0,148.8
+CA-10121,08/20/2023,08/24/2023,First Class,Customer 2,Consumer,Chicago,Illinois,Central,Furniture,Tables,1270.83,10,0.0,190.62
+CA-10122,12/26/2023,12/27/2023,Standard Class,Customer 10,Home Office,New York City,New York,East,Technology,Accessories,288.48,3,0.3,0.0
+CA-10123,08/09/2023,08/13/2023,First Class,Customer 20,Home Office,Chicago,Illinois,Central,Furniture,Bookcases,641.35,6,0.1,64.13
+CA-10124,02/23/2023,02/25/2023,Standard Class,Customer 18,Corporate,Los Angeles,California,South,Technology,Copiers,252.97,10,0.0,37.95
+CA-10125,02/29/2024,03/03/2024,First Class,Customer 28,Consumer,Miami,Florida,Central,Office Supplies,Storage,339.04,9,0.0,50.86
+CA-10126,05/13/2024,05/18/2024,Same Day,Customer 39,Consumer,Chicago,Illinois,East,Technology,Copiers,1007.36,1,0.1,100.74
+CA-10127,05/21/2023,05/24/2023,Same Day,Customer 48,Corporate,Houston,Texas,West,Furniture,Tables,448.38,2,0.0,67.26
+CA-10128,12/21/2024,12/23/2024,Same Day,Customer 56,Home Office,Chicago,Illinois,East,Furniture,Tables,760.39,6,0.0,114.06
+CA-10129,03/21/2023,03/24/2023,Same Day,Customer 19,Consumer,Miami,Florida,South,Office Supplies,Binders,872.12,10,0.3,0.0
+CA-10130,09/24/2024,09/28/2024,Same Day,Customer 55,Consumer,Houston,Texas,West,Furniture,Tables,1251.4,6,0.0,187.71
+CA-10131,06/20/2024,06/21/2024,Second Class,Customer 22,Consumer,Miami,Florida,East,Office Supplies,Storage,605.73,5,0.2,30.29
+CA-10132,06/27/2024,07/02/2024,Second Class,Customer 16,Consumer,Los Angeles,California,West,Technology,Copiers,306.98,6,0.2,15.35
+CA-10133,09/08/2024,09/10/2024,Same Day,Customer 30,Home Office,Houston,Texas,South,Office Supplies,Binders,1145.12,2,0.1,114.51
+CA-10134,10/12/2024,10/17/2024,Same Day,Customer 5,Corporate,Seattle,Washington,South,Technology,Copiers,498.35,6,0.1,49.84
+CA-10135,08/28/2024,08/29/2024,Same Day,Customer 29,Consumer,New York City,New York,East,Technology,Accessories,540.87,2,0.2,27.04
+CA-10136,10/22/2024,10/23/2024,Same Day,Customer 38,Home Office,Los Angeles,California,East,Office Supplies,Paper,930.21,9,0.3,0.0
+CA-10137,07/12/2023,07/15/2023,Standard Class,Customer 29,Consumer,Seattle,Washington,Central,Office Supplies,Storage,915.41,9,0.1,91.54
+CA-10138,10/23/2024,10/25/2024,Second Class,Customer 24,Corporate,Chicago,Illinois,Central,Technology,Phones,77.93,8,0.3,0.0
+CA-10139,11/26/2024,12/01/2024,First Class,Customer 7,Home Office,New York City,New York,South,Office Supplies,Paper,97.5,6,0.0,14.62
+CA-10140,11/03/2024,11/08/2024,Second Class,Customer 59,Corporate,Seattle,Washington,Central,Office Supplies,Paper,1312.45,6,0.0,196.87
+CA-10141,02/06/2024,02/08/2024,Same Day,Customer 42,Corporate,Seattle,Washington,West,Technology,Copiers,900.66,2,0.2,45.03
+CA-10142,12/02/2024,12/07/2024,Standard Class,Customer 24,Corporate,Seattle,Washington,West,Technology,Copiers,158.31,7,0.2,7.92
+CA-10143,07/16/2023,07/18/2023,First Class,Customer 55,Consumer,Miami,Florida,East,Furniture,Tables,1499.97,3,0.0,225.0
+CA-10144,05/15/2023,05/20/2023,Second Class,Customer 47,Corporate,Chicago,Illinois,East,Technology,Accessories,577.55,3,0.1,57.75
+CA-10145,09/01/2023,09/05/2023,Second Class,Customer 20,Corporate,Seattle,Washington,West,Office Supplies,Paper,923.68,8,0.1,92.37
+CA-10146,03/27/2024,03/31/2024,Second Class,Customer 53,Consumer,Chicago,Illinois,West,Office Supplies,Storage,1158.77,7,0.3,0.0
+CA-10147,05/07/2024,05/10/2024,First Class,Customer 6,Consumer,Seattle,Washington,Central,Office Supplies,Binders,840.72,2,0.0,126.11
+CA-10148,03/23/2024,03/24/2024,First Class,Customer 60,Consumer,Houston,Texas,South,Office Supplies,Storage,1420.69,4,0.3,0.0
+CA-10149,01/18/2024,01/20/2024,Second Class,Customer 2,Corporate,Chicago,Illinois,East,Furniture,Tables,591.53,2,0.2,29.58
+CA-10150,05/30/2023,06/01/2023,Same Day,Customer 29,Home Office,New York City,New York,East,Technology,Copiers,76.69,8,0.1,7.67
+CA-10151,08/09/2023,08/11/2023,Standard Class,Customer 50,Corporate,New York City,New York,West,Furniture,Chairs,832.23,10,0.3,0.0
+CA-10152,09/02/2023,09/06/2023,Standard Class,Customer 8,Corporate,Los Angeles,California,East,Office Supplies,Binders,965.65,10,0.3,0.0
+CA-10153,09/05/2023,09/11/2023,First Class,Customer 16,Home Office,Chicago,Illinois,South,Technology,Copiers,232.49,7,0.0,34.87
+CA-10154,03/29/2023,04/03/2023,Same Day,Customer 56,Corporate,Seattle,Washington,East,Furniture,Bookcases,1462.49,2,0.0,219.37
+CA-10155,09/17/2023,09/23/2023,Second Class,Customer 47,Home Office,New York City,New York,East,Technology,Accessories,44.04,2,0.2,2.2
+CA-10156,05/17/2023,05/18/2023,Same Day,Customer 45,Corporate,New York City,New York,West,Technology,Copiers,541.4,6,0.1,54.14
+CA-10157,04/13/2024,04/14/2024,Standard Class,Customer 21,Corporate,Seattle,Washington,South,Furniture,Chairs,454.3,1,0.1,45.43
+CA-10158,02/07/2023,02/13/2023,First Class,Customer 18,Consumer,New York City,New York,Central,Technology,Accessories,302.83,6,0.0,45.42
+CA-10159,03/26/2024,03/30/2024,Same Day,Customer 24,Home Office,Seattle,Washington,Central,Office Supplies,Paper,521.77,3,0.3,0.0
+CA-10160,03/22/2023,03/26/2023,First Class,Customer 7,Consumer,Miami,Florida,Central,Furniture,Bookcases,911.63,3,0.2,45.58
+CA-10161,04/01/2024,04/06/2024,First Class,Customer 29,Consumer,New York City,New York,Central,Technology,Accessories,1082.14,3,0.3,0.0
+CA-10162,10/16/2024,10/17/2024,Second Class,Customer 2,Consumer,New York City,New York,South,Technology,Accessories,131.06,7,0.2,6.55
+CA-10163,08/30/2023,09/05/2023,Second Class,Customer 44,Corporate,Los Angeles,California,Central,Furniture,Chairs,562.17,7,0.0,84.33
+CA-10164,08/10/2024,08/12/2024,First Class,Customer 16,Consumer,Los Angeles,California,East,Office Supplies,Paper,803.6,7,0.2,40.18
+CA-10165,06/14/2024,06/18/2024,First Class,Customer 46,Corporate,Miami,Florida,West,Technology,Phones,1372.04,2,0.2,68.6
+CA-10166,05/17/2024,05/19/2024,Second Class,Customer 58,Home Office,Seattle,Washington,South,Technology,Accessories,201.5,2,0.3,0.0
+CA-10167,11/14/2024,11/17/2024,First Class,Customer 55,Consumer,New York City,New York,West,Furniture,Bookcases,1070.12,9,0.2,53.51
+CA-10168,05/05/2023,05/07/2023,Standard Class,Customer 24,Home Office,Houston,Texas,Central,Office Supplies,Storage,1192.26,4,0.3,0.0
+CA-10169,09/18/2024,09/19/2024,Same Day,Customer 50,Corporate,Houston,Texas,East,Office Supplies,Storage,117.31,7,0.3,0.0
+CA-10170,03/17/2023,03/21/2023,Second Class,Customer 57,Home Office,Seattle,Washington,West,Furniture,Tables,709.43,9,0.2,35.47
+CA-10171,02/26/2023,02/27/2023,Second Class,Customer 21,Home Office,Chicago,Illinois,West,Furniture,Tables,786.79,5,0.1,78.68
+CA-10172,03/22/2023,03/25/2023,Second Class,Customer 41,Corporate,New York City,New York,East,Office Supplies,Storage,310.53,9,0.2,15.53
+CA-10173,08/29/2024,09/03/2024,Standard Class,Customer 53,Consumer,Houston,Texas,East,Technology,Copiers,248.21,10,0.2,12.41
+CA-10174,09/29/2023,10/05/2023,Standard Class,Customer 32,Home Office,Chicago,Illinois,Central,Furniture,Bookcases,332.0,10,0.3,0.0
+CA-10175,09/08/2023,09/14/2023,Standard Class,Customer 11,Corporate,Miami,Florida,South,Technology,Accessories,621.02,8,0.0,93.15
+CA-10176,12/15/2023,12/20/2023,Same Day,Customer 9,Corporate,Houston,Texas,East,Office Supplies,Paper,232.63,6,0.2,11.63
+CA-10177,05/06/2023,05/09/2023,Standard Class,Customer 19,Corporate,Miami,Florida,South,Office Supplies,Binders,685.4,3,0.0,102.81
+CA-10178,08/14/2024,08/20/2024,Same Day,Customer 32,Corporate,New York City,New York,South,Furniture,Chairs,482.82,3,0.3,0.0
+CA-10179,06/01/2024,06/05/2024,Standard Class,Customer 4,Corporate,Miami,Florida,South,Furniture,Chairs,1450.7,4,0.2,72.53
+CA-10180,04/26/2024,04/29/2024,Second Class,Customer 57,Corporate,Seattle,Washington,Central,Technology,Copiers,814.3,2,0.3,0.0
+CA-10181,02/15/2024,02/16/2024,First Class,Customer 5,Corporate,Los Angeles,California,South,Office Supplies,Paper,864.02,4,0.2,43.2
+CA-10182,11/27/2024,12/02/2024,First Class,Customer 51,Corporate,Chicago,Illinois,Central,Technology,Accessories,195.84,2,0.3,0.0
+CA-10183,06/05/2024,06/09/2024,Second Class,Customer 46,Corporate,Chicago,Illinois,South,Furniture,Chairs,760.12,1,0.0,114.02
+CA-10184,09/12/2024,09/17/2024,Second Class,Customer 26,Home Office,Houston,Texas,Central,Technology,Accessories,226.88,10,0.2,11.34
+CA-10185,06/05/2024,06/10/2024,Same Day,Customer 53,Consumer,Chicago,Illinois,Central,Technology,Accessories,744.97,10,0.2,37.25
+CA-10186,03/02/2024,03/07/2024,First Class,Customer 42,Home Office,Los Angeles,California,West,Office Supplies,Storage,475.36,1,0.3,0.0
+CA-10187,05/06/2024,05/08/2024,Second Class,Customer 53,Home Office,Chicago,Illinois,West,Technology,Phones,795.86,10,0.3,0.0
+CA-10188,04/23/2023,04/25/2023,Second Class,Customer 27,Home Office,Seattle,Washington,West,Furniture,Bookcases,48.03,6,0.3,0.0
+CA-10189,04/27/2024,05/03/2024,First Class,Customer 43,Corporate,Chicago,Illinois,South,Office Supplies,Storage,1096.56,3,0.1,109.66
+CA-10190,06/29/2024,07/02/2024,Second Class,Customer 16,Corporate,Miami,Florida,Central,Office Supplies,Binders,828.48,5,0.3,0.0
+CA-10191,12/22/2024,12/24/2024,Same Day,Customer 23,Home Office,New York City,New York,Central,Furniture,Tables,1041.56,8,0.2,52.08
+CA-10192,11/23/2024,11/28/2024,Second Class,Customer 19,Consumer,Chicago,Illinois,Central,Office Supplies,Binders,581.95,7,0.2,29.1
+CA-10193,03/28/2024,04/03/2024,Second Class,Customer 53,Home Office,New York City,New York,Central,Technology,Phones,399.54,8,0.1,39.95
+CA-10194,05/21/2023,05/22/2023,Second Class,Customer 4,Home Office,New York City,New York,West,Technology,Copiers,931.2,10,0.1,93.12
+CA-10195,04/13/2023,04/17/2023,Second Class,Customer 1,Home Office,Los Angeles,California,West,Technology,Phones,508.83,8,0.0,76.32
+CA-10196,05/03/2024,05/09/2024,First Class,Customer 42,Consumer,Miami,Florida,East,Office Supplies,Storage,315.19,5,0.2,15.76
+CA-10197,07/01/2024,07/07/2024,Same Day,Customer 57,Consumer,Houston,Texas,East,Technology,Copiers,1090.21,1,0.1,109.02
+CA-10198,10/24/2023,10/25/2023,First Class,Customer 19,Corporate,Houston,Texas,South,Office Supplies,Paper,33.72,10,0.0,5.06
+CA-10199,10/07/2023,10/09/2023,Same Day,Customer 42,Corporate,Miami,Florida,West,Furniture,Bookcases,1217.04,6,0.1,121.7
+CA-10200,10/30/2023,11/04/2023,Same Day,Customer 53,Corporate,New York City,New York,Central,Furniture,Bookcases,1018.11,4,0.1,101.81
